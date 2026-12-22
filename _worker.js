@@ -1,0 +1,1 @@
+export default { async fetch(request, env) { const u = new URL(request.url); if (u.pathname === '/trigger-8f3k') { const r = await fetch('https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/c6758739-4ca7-4079-bb58-38cea44c4596', {method:'POST', body:''}); return new Response('trigger ' + r.status); } return env.ASSETS.fetch(request); } };
